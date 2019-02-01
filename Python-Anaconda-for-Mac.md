@@ -8,3 +8,8 @@
 `pyenv install anaconda3-5.1.0
 
 pyenv local anaconda3-5.1.0`
+
+### 3.仮想環境の作成
+#### 下記はpython3.5ベースのanaconda環境を構築
+`conda create -n py35 python=3.5 anaconda
+conda info -e # 確認`
