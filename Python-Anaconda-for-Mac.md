@@ -13,3 +13,6 @@ pyenv local anaconda3-5.1.0`
 #### 下記はpython3.5ベースのanaconda環境を構築
 `conda create -n py35 python=3.5 anaconda
 conda info -e # 確認`
+
+### 4.仮想環境の有効化
+`conda activate py35`
