@@ -16,3 +16,9 @@ conda info -e # 確認`
 
 ### 4.仮想環境の有効化
 `conda activate py35`
+
+### 5.仮想環境の無効化
+`conda deactivate`
+
+### 6.不要になったら削除
+`conda remove -n py35 --all`
