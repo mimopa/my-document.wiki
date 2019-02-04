@@ -1,8 +1,10 @@
 Dockerを使ったLambdaFunctionの作成
 事前にDockerfileを作成する
 
-$ docker build -t lambda_headless_chrome .
-$ docker run -v "${PWD}":/var/task lambda_headless_chrome
+`$ docker build -t lambda_headless_chrome .  
+$ docker run -v "${PWD}":/var/task lambda_headless_chrome`
+
+
 
 S3 bucket:jdmchandson001
 key:deployu_package.zip
